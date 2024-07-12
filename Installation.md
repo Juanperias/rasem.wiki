@@ -1,4 +1,4 @@
-# Installation
+# Using the arch script
 If you use arch linux you can install rasem running this script.
 
 ```bash
@@ -8,7 +8,7 @@ With this you can create your project using
 ```bash
 rasem new <project-name>
 ```
-## Manual installation
+# Manual installation
 For install rasem you need this programs
 	1. clang
 	2. [i386-elf-ld](https://github.com/mell-o-tron/MellOs/blob/main/A_Setup/setup-gcc-debian.sh)
